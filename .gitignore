@@ -1,0 +1,6 @@
+data/*.csv
+outputs/*.txt
+outputs/*.json
+.DS_Store
+__pycache__/
+*.pyc
